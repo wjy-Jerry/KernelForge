@@ -1,0 +1,12 @@
+WARNING: Device-side CUDA Event completion trace is currently enabled.
+         This may increase runtime overhead and the likelihood of false
+         dependencies across CUDA Streams. If you wish to avoid this, please
+         disable the feature with --cuda-event-trace=false.
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-a69c.qdstrm'
+[1/1] [0%                          ] qwen.nsys-repProcessing events...
+[1/1] [0%                          ] qwen.nsys-rep[1/1] [==========48%               ] qwen.nsys-rep[1/1] [===========52%              ] qwen.nsys-rep[1/1] [============57%             ] qwen.nsys-rep[1/1] [========================100%] qwen.nsys-rep[1/1] [========================100%] qwen.nsys-rep
+Generated:
+	/workspace/outputs/KernelForge/results/qwen.nsys-rep

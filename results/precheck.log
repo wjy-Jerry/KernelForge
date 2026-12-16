@@ -1,0 +1,10 @@
+bash: /opt/python/lib/libtinfo.so.6: no version information available (required by bash)
+Run directory /workspace/work/run.F46PVw
+config.json: OK
+generation_config.json: OK
+merges.txt: OK
+model.safetensors: OK
+tokenizer.json: OK
+tokenizer_config.json: OK
+vocab.json: OK
+third_party/flag_gems/fused_add_rms_norm.py: OK

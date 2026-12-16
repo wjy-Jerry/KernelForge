@@ -1,0 +1,24 @@
+name: CPU checks and retained GPU evidence
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    name: CPU only / syntax, regression logic and evidence integrity
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python -m compileall -q .
+      - run: bash -n reproduce.sh && bash -n acceptance/clean.sh && bash -n candidate/local.sh && bash -n candidate/check.sh
+      - run: python audit.py
+      - run: python -m unittest discover -s acceptance -p 'test_cpu.py' -v
+      - run: echo 'Local GPU evidence reviewed on CPU. No GPU execution or RC approval in GitHub Actions.' >> "$GITHUB_STEP_SUMMARY"

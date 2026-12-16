@@ -1,0 +1,12 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z40hgemm_mma_m16n8k16_mma2x4_warp4x4_kernelILi16ELi8ELi16ELi2ELi4ELi4ELi4ELi8ELi8EEvP6__halfS1_S1_iii' for 'sm_89'
+ptxas info    : Function properties for _Z40hgemm_mma_m16n8k16_mma2x4_warp4x4_kernelILi16ELi8ELi16ELi2ELi4ELi4ELi4ELi8ELi8EEvP6__halfS1_S1_iii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 78 registers, 10496 bytes smem, 388 bytes cmem[0]
+nvlink fatal   : Input file '/opt/python/bin/../lib/libcudadevrt.a:cuda_device_runtime.o' newer than toolkit (124 vs 121)
+Traceback (most recent call last):
+  File "/workspace/outputs/KernelForge/prepare.py", line 31, in <module>
+    subprocess.run(['nvcc','-include','stdint.h','-ccbin=g++-12','-arch=sm_89','-O3','--shared','-Xcompiler=-fPIC','-Xptxas=-v',
+  File "/opt/python/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['nvcc', '-include', 'stdint.h', '-ccbin=g++-12', '-arch=sm_89', '-O3', '--shared', '-Xcompiler=-fPIC', '-Xptxas=-v', 'local.cu', '-o', 'leet.so']' returned non-zero exit status 1.

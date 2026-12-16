@@ -1,0 +1,11 @@
+{
+  "fused.py": "6c82e7855506a906f6cb28773cfe49b7a4f59a459b58bb3832709bc0af07d1bc",
+  "upstream.py": "746a3b5661238f412d192ff87a192921916d082b4f3e84129ab2031d38b19f1f",
+  "model.py": "c025acda2f3615138ef6f9892d26042bad58cb15e0c138641e02569ae68c6412",
+  "long_context.py": "48a0490f1150899b941b7b98da2278a2a47156dc3b305a1b4a053f2042cf3f44",
+  "bench.py": "c1196255af68651be27e59081ad9fc40ab8b27d305ccedb4d4620f54aefd431c",
+  "cases.json": "abf9c8c3081d7edf4b236eb6de56c248cc98a4b1e1a03c79fec0c97ff5c724c0",
+  "prepare.py": "e153e3a85c391ecc90708391ba14a3d3b46d7b6e8419ff173c482ea91753a4d1",
+  "candidate/flashinfer-0.1.1.patch": "30c2fddea3ac17e67d30a4ae8e2ec0e7c486d631661dfb7bd0404fb56368e7df",
+  "third_party/flag_gems/fused_add_rms_norm.py": "04a1a2fdb937bfd8d901923288be7cdab1ce6e633d3bc85ed10fb75b5d3d0ffd"
+}

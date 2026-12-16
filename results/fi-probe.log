@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/workspace/work/py/flashinfer/decode.py", line 161, in single_decode_with_kv_cache
+    raise RuntimeError(
+RuntimeError: Please set `use_tensor_cores=True` in single_decode_with_kv_cache for group size 7.

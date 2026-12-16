@@ -1,0 +1,11 @@
+In file included from /opt/python/bin/../include/cuda_runtime.h:82,
+                 from <command-line>:
+/opt/python/bin/../include/crt/host_config.h:132:2: error: #error -- unsupported GNU version! gcc versions later than 12 are not supported! The nvcc flag '-allow-unsupported-compiler' can be used to override this version check; however, using an unsupported host compiler may cause compilation failure or incorrect run time execution. Use at your own risk.
+  132 | #error -- unsupported GNU version! gcc versions later than 12 are not supported! The nvcc flag '-allow-unsupported-compiler' can be used to override this version check; however, using an unsupported host compiler may cause compilation failure or incorrect run time execution. Use at your own risk.
+      |  ^~~~~
+Traceback (most recent call last):
+  File "/workspace/outputs/KernelForge/prepare.py", line 31, in <module>
+    subprocess.run(['nvcc','-arch=sm_89','-O3','--shared','-Xcompiler=-fPIC','-Xptxas=-v',
+  File "/opt/python/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['nvcc', '-arch=sm_89', '-O3', '--shared', '-Xcompiler=-fPIC', '-Xptxas=-v', 'local.cu', '-o', 'leet.so']' returned non-zero exit status 1.

@@ -1,0 +1,33 @@
+flashinfer-0.0.2+cu121torch2.1-cp310-cp310-linux_x86_64.whl
+flashinfer-0.0.3+cu121torch2.1-cp310-cp310-linux_x86_64.whl
+flashinfer-0.0.4+cu121torch2.1-cp310-cp310-linux_x86_64.whl
+flashinfer-0.0.5+cu121torch2.1-cp310-cp310-linux_x86_64.whl
+flashinfer-0.0.6+cu121torch2.1-cp310-cp310-linux_x86_64.whl
+flashinfer-0.0.7+cu121torch2.1-cp310-cp310-linux_x86_64.whl
+flashinfer-0.0.8+cu121torch2.1-cp310-cp310-linux_x86_64.whl
+flashinfer-0.0.9+cu121torch2.1-cp310-cp310-linux_x86_64.whl
+flashinfer-0.1.0+cu121torch2.1-cp310-cp310-linux_x86_64.whl
+flashinfer-0.1.1+cu121torch2.1-cp310-cp310-linux_x86_64.whl
+983:    use_tensor_cores: bool,
+1142:    use_tensor_cores: bool = False,
+1162:    use_tensor_cores: bool = False,
+1182:    use_tensor_cores: bool = False,
+1213:    use_tensor_cores: bool
+1293:    if use_tensor_cores:
+1505:        use_tensor_cores: bool = False,
+1715:            if use_tensor_cores:
+28:import torch.version
+30:from torch.torch_version import TorchVersion
+31:from torch.torch_version import __version__ as torch_version
+516:if TorchVersion(torch_version) < TorchVersion("2.4"):
+518:    def register_custom_op(
+529:    def register_fake_op(
+537:    def register_custom_op(
+546:        # NOTE(Zihao): torch.library.custom_op has significant overhead as mentioned in the following link
+549:        # return torch.library.custom_op(
+558:    def register_fake_op(
+562:        # return torch.library.register_fake(name, fn)
+568:    if major == 9 and torch.version.cuda >= "12.3":
+811:    return major == 9 and version_at_least(torch.version.cuda, "12.3")
+817:    return major == 10 and version_at_least(torch.version.cuda, "12.8")
+823:    return major == 10 and version_at_least(torch.version.cuda, "12.9")

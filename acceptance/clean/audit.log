@@ -1,0 +1,12 @@
+tune 48 validated measurements, 0 expected unsupported calls
+holdout 60 validated measurements, 0 expected unsupported calls
+repeat 60 validated measurements, 0 expected unsupported calls
+ablate 120 validated measurements, 0 expected unsupported calls
+other 22 validated measurements, 24 expected unsupported calls
+backported 34 validated measurements, 12 expected unsupported calls
+blas 16 validated measurements, 0 expected unsupported calls
+model all records present
+model2 all records present
+long all records present
+long2 all records present
+ModelServe, quality and CSV counts OK

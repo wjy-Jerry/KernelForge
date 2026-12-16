@@ -1,0 +1,8 @@
+test_guards (__main__.Norm) ... ok
+test_nondefault_stream (__main__.Norm) ... ok
+test_rounding_and_masks (__main__.Norm) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 10.710s
+
+OK

@@ -1,0 +1,16 @@
+# Python 3.10, Linux x86_64. Install the cu121 torch wheel first (see README).
+torch==2.1.2+cu121
+triton==2.1.0
+numpy==1.24.4
+transformers==4.49.0
+tokenizers==0.21.4
+safetensors==0.8.0
+huggingface-hub==0.36.2
+fastapi==0.115.12
+starlette==0.46.2
+pydantic==2.13.5
+uvicorn==0.53.0
+httpx==0.28.1
+anyio==4.15.1
+jinja2==3.1.6
+flashinfer @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.1.1/flashinfer-0.1.1%2Bcu121torch2.1-cp310-cp310-linux_x86_64.whl#sha256=378425cbf573f19ad0d53f995880e3e3c36664c420cc1992da4d8e89313ed94a

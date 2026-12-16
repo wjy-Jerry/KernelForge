@@ -1,0 +1,11 @@
+cublas 120405
+['/opt/python/lib/libcublas.so.12.4.5.8', '/opt/python/lib/libcublasLt.so.12.4.5.8', '/opt/python/lib/python3.10/site-packages/torch/lib/libcudart-9335f6a2.so.12']
+/opt/python/conda-meta/cuda-cudart-12.4.127-0.json
+/opt/python/conda-meta/cuda-cudart-dev-12.4.127-0.json
+/opt/python/conda-meta/cuda-cudart-static-12.4.127-0.json
+/opt/python/conda-meta/cuda-cupti-12.4.127-0.json
+/opt/python/conda-meta/cuda-cupti-static-12.4.127-0.json
+/opt/python/conda-meta/cuda-nvcc-12.1.105-0.json
+/opt/python/conda-meta/libcublas-12.4.5.8-0.json
+/opt/python/conda-meta/libcublas-dev-12.4.5.8-0.json
+/opt/python/conda-meta/libcublas-static-12.4.5.8-0.json

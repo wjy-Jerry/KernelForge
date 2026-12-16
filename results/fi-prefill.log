@@ -1,0 +1,3 @@
+(q: torch.Tensor, k: torch.Tensor, v: torch.Tensor, custom_mask: Optional[torch.Tensor] = None, packed_custom_mask: Optional[torch.Tensor] = None, causal: bool = False, kv_layout: str = 'NHD', pos_encoding_mode: str = 'NONE', allow_fp16_qk_reduction: bool = False, sm_scale: Optional[float] = None, logits_soft_cap: Optional[float] = None, rope_scale: Optional[float] = None, rope_theta: Optional[float] = None)
+14 tensor(-0.0281, device='cuda:0', dtype=torch.float16)
+16 tensor(-0.4575, device='cuda:0', dtype=torch.float16)

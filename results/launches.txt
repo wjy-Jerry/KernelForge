@@ -1,0 +1,10 @@
+qwen GPU kernel table present False
+range, API, count, mean API us stock cuLaunchKernel 122 12.989
+range, API, count, mean API us stock cudaLaunchKernel_v7000 1985 12.181
+range, API, count, mean API us FlagGems cuLaunchKernel 170 15.467
+range, API, count, mean API us FlagGems cudaLaunchKernel_v7000 1553 12.578
+range, API, count, mean API us KF cuLaunchKernel 170 17.024
+range, API, count, mean API us KF cudaLaunchKernel_v7000 1553 12.792
+range, API, count, mean API us KF-round cuLaunchKernel 170 14.744
+range, API, count, mean API us KF-round cudaLaunchKernel_v7000 1553 13.909
+hooks GPU kernel table present False

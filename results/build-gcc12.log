@@ -1,0 +1,47 @@
+local.cu(107): error: identifier "uint32_t" is undefined
+    uint32_t RC[2] = {0, 0};
+    ^
+
+local.cu(126): error: identifier "uint32_t" is undefined
+      uint32_t RA[4];
+      ^
+
+local.cu(127): error: identifier "uint32_t" is undefined
+      uint32_t RB[2];
+      ^
+
+local.cu(131): error: identifier "uint32_t" is undefined
+      uint32_t load_smem_a_ptr =
+      ^
+
+local.cu(134): error: identifier "uint32_t" is undefined
+      uint32_t load_smem_b_ptr = __cvta_generic_to_shared(&s_b[lane_id % 16][0]);
+      ^
+
+local.cu(205): error: identifier "uint32_t" is undefined
+    uint32_t RC[WARP_TILE_M][WARP_TILE_N][2];
+    ^
+
+local.cu(229): error: identifier "uint32_t" is undefined
+      uint32_t RA[WARP_TILE_M][4];
+      ^
+
+local.cu(230): error: identifier "uint32_t" is undefined
+      uint32_t RB[WARP_TILE_N][2];
+      ^
+
+local.cu(238): error: identifier "uint32_t" is undefined
+        uint32_t lane_smem_a_ptr =
+        ^
+
+local.cu(248): error: identifier "uint32_t" is undefined
+        uint32_t lane_smem_b_ptr =
+        ^
+
+10 errors detected in the compilation of "local.cu".
+Traceback (most recent call last):
+  File "/workspace/outputs/KernelForge/prepare.py", line 31, in <module>
+    subprocess.run(['nvcc','-ccbin=g++-12','-arch=sm_89','-O3','--shared','-Xcompiler=-fPIC','-Xptxas=-v',
+  File "/opt/python/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['nvcc', '-ccbin=g++-12', '-arch=sm_89', '-O3', '--shared', '-Xcompiler=-fPIC', '-Xptxas=-v', 'local.cu', '-o', 'leet.so']' returned non-zero exit status 2.

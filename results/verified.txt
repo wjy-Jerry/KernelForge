@@ -1,0 +1,28 @@
+qwen GPU kernel table present False
+range, API, count, mean API us stock cuLaunchKernel 122 12.989
+range, API, count, mean API us stock cudaLaunchKernel_v7000 1985 12.181
+range, API, count, mean API us FlagGems cuLaunchKernel 170 15.467
+range, API, count, mean API us FlagGems cudaLaunchKernel_v7000 1553 12.578
+range, API, count, mean API us KF cuLaunchKernel 170 17.024
+range, API, count, mean API us KF cudaLaunchKernel_v7000 1553 12.792
+range, API, count, mean API us KF-round cuLaunchKernel 170 14.744
+range, API, count, mean API us KF-round cudaLaunchKernel_v7000 1553 13.909
+binary GPU kernel table present False
+range, API, count, mean API us stock cuLaunchKernel 122 11.9
+range, API, count, mean API us stock cudaLaunchKernel_v7000 1985 9.842
+range, API, count, mean API us FlagGems cuLaunchKernel 170 12.003
+range, API, count, mean API us FlagGems cudaLaunchKernel_v7000 1553 7.391
+range, API, count, mean API us KF cuLaunchKernel 170 10.721
+range, API, count, mean API us KF cudaLaunchKernel_v7000 1553 7.291
+range, API, count, mean API us KF-round cuLaunchKernel 170 11.855
+range, API, count, mean API us KF-round cudaLaunchKernel_v7000 1553 7.532
+successful launches FlagGems binary/fused_add_rms_norm_kernel_0d1d2d3d4c5d6c7d8 48
+successful launches KF binary/kf_residual_norm_0d1d2d 48
+successful launches KF-round binary/kf_residual_norm_0d1d2d 48
+ops GPU kernel table present False
+range, API, count, mean API us original cuLaunchKernel 1 18.569
+range, API, count, mean API us fused cuLaunchKernel 1 13.083
+range, API, count, mean API us leet cudaLaunchKernel_v7000 1 12.711
+range, API, count, mean API us mm cudaLaunchKernel_v7000 1 12.515
+range, API, count, mean API us attention cudaLaunchKernel_v7000 5 9.41
+range, API, count, mean API us flash cudaLaunchKernel_v7000 2 10.111

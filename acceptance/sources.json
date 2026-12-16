@@ -1,0 +1,82 @@
+{
+  "flagos-ai/FlagGems": {
+    "sha": "aa32cd100758d3a8182612680fcb368f9c53d011",
+    "license_files": {
+      "LICENSE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    "notices": []
+  },
+  "xlite-dev/LeetCUDA": {
+    "sha": "a36694c08155fd261ecf8e208f9b874a5eac9d07",
+    "license_files": {
+      "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "notices": []
+  },
+  "wjy-Jerry/ModelServe": {
+    "sha": "217b0129a08d9e3c02a94ba053e4c7b7ead1155a",
+    "license_files": {
+      "LICENSE": "bbc98c0a0a86e3eeeab3853dfb52243cfbc1ddf51f9bdc4e7744d351f7dec772"
+    },
+    "notices": [
+      "NOTICE.md"
+    ]
+  },
+  "NVIDIA/cutlass": {
+    "sha": "2e1c24eaf13927ff97cd991d1fbdd6bf242da36a",
+    "license_files": {
+      "LICENSE.txt": "4487183416eb822a8c564d45fa2b20c78cb338687eeb8b5b896224efe19df68d"
+    },
+    "notices": []
+  },
+  "Dao-AILab/flash-attention": {
+    "sha": "a05e38220c1c16196c5995aae4bb91fe2b7e3bbd",
+    "license_files": {
+      "LICENSE": "8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73"
+    },
+    "notices": []
+  },
+  "flashinfer-ai/flashinfer": {
+    "sha": "eeb132524035005768a580637383eac9d83a2683",
+    "license_files": {
+      "LICENSE": "dc0db549d8bce24355964e74f56f4709819ffc3549618af3f2595ae2833f5a9c"
+    },
+    "notices": [
+      "NOTICE"
+    ]
+  },
+  "BBuf/how-to-optim-algorithm-in-cuda": {
+    "sha": "42ecc924ea5eb9e271fde67c179050237c3269af",
+    "license_files": {},
+    "notices": []
+  },
+  "karpathy/llm.c": {
+    "sha": "f1e2ace651495b74ae22d45d1723443fd00ecd3a",
+    "license_files": {
+      "LICENSE": "c8fc942cedc336632b722d341919d6b5530c42dbf5ea6ad8a0e2ca127e2edf4d"
+    },
+    "notices": []
+  },
+  "flashinfer-ai/flashinfer@0.1.1": {
+    "sha": "b64d5c9d692c036358bdc29c6b7557ab1a900a2e",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "flashinfer-ai/flashinfer@0.2.5-probe": {
+    "sha": "592b110a78725e034daf3a3c978053e7dae92e5c"
+  },
+  "Qwen/Qwen2.5-0.5B-Instruct": {
+    "sha": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "huggingface/transformers@v4.49.0": {
+    "sha": "a22a4378d97d06b7a1d9abad6e0086d30fdea199",
+    "src/transformers/models/qwen2/modeling_qwen2.py": "47b16c0075bf2406ea17175ad3b63fc00a72fa210767b50d68423bec7a8b384b"
+  },
+  "triton-lang/triton@v2.1.0": {
+    "sha": "da40a1e984bf57c4708daf603eb427442025f99b",
+    "python/triton/runtime/jit.py": "241394c51826a7b3556b8281eab1ea7db7ca2fcd5d010770728fc44a5f21e3c7"
+  },
+  "pytorch/pytorch@v2.1.2": {
+    "sha": "a8e7c98cb95ff97bb30a728c6b2a1ce6bff946eb",
+    "LICENSE": "d63aaf3622186b2a761832a5704edeef1f25d08f5b9c50ac4e435befc8e348a8"
+  }
+}

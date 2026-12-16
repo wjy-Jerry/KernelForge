@@ -1,0 +1,10 @@
+@EXPLICIT
+https://conda.anaconda.org/nvidia/linux-64/cuda-cccl-12.4.127-0.tar.bz2#90bcbf580038ee64d11555ed97d0eab0
+https://conda.anaconda.org/nvidia/linux-64/cuda-cudart-12.4.127-0.tar.bz2#3f783f2954e59ff9f8df2b2dbc854266
+https://conda.anaconda.org/nvidia/linux-64/cuda-cudart-dev-12.4.127-0.tar.bz2#bc7ea111245c8da173029964f2098084
+https://conda.anaconda.org/nvidia/linux-64/cuda-cuobjdump-12.4.127-0.tar.bz2#001245d79965267fe26f742134bcbefd
+https://conda.anaconda.org/nvidia/linux-64/cuda-cupti-12.4.127-0.tar.bz2#a77ad7a9e4edf53329898e5fdaccdc34
+https://conda.anaconda.org/nvidia/linux-64/cuda-driver-dev-12.4.127-0.tar.bz2#309fe813e7d4be5b6e317e8adc5ed4f4
+https://conda.anaconda.org/nvidia/label/cuda-12.1.1/linux-64/cuda-nvcc-12.1.105-0.tar.bz2#2dadb744089a5326480060bdd7d0c045
+https://conda.anaconda.org/nvidia/linux-64/cuda-nvrtc-12.4.127-0.tar.bz2#d4d0da7490723dabe3d5f985ef4a963a
+https://conda.anaconda.org/nvidia/linux-64/libcublas-12.4.5.8-0.tar.bz2#1ca600f8d1329496d8c21c904be007dc

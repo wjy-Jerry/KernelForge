@@ -1,0 +1,53 @@
+2 channel Terms of Service accepted
+Retrieving notices: ...working... done
+
+Downloading and Extracting Packages: ...working... done
+
+## Package Plan ##
+
+  environment location: /tmp/validation/cuda
+
+  added / updated specs:
+    - nvidia/label/cuda-12.1.1/linux-64::cuda-nvcc==12.1.105=0
+    - nvidia/linux-64::cuda-cccl==12.4.127=0
+    - nvidia/linux-64::cuda-cudart-dev==12.4.127=0
+    - nvidia/linux-64::cuda-cudart==12.4.127=0
+    - nvidia/linux-64::cuda-cuobjdump==12.4.127=0
+    - nvidia/linux-64::cuda-cupti==12.4.127=0
+    - nvidia/linux-64::cuda-driver-dev==12.4.127=0
+    - nvidia/linux-64::cuda-nvrtc==12.4.127=0
+    - nvidia/linux-64::libcublas==12.4.5.8=0
+
+
+The following NEW packages will be INSTALLED:
+
+  cuda-cccl          nvidia/linux-64::cuda-cccl-12.4.127-0 
+  cuda-cudart        nvidia/linux-64::cuda-cudart-12.4.127-0 
+  cuda-cudart-dev    nvidia/linux-64::cuda-cudart-dev-12.4.127-0 
+  cuda-cuobjdump     nvidia/linux-64::cuda-cuobjdump-12.4.127-0 
+  cuda-cupti         nvidia/linux-64::cuda-cupti-12.4.127-0 
+  cuda-driver-dev    nvidia/linux-64::cuda-driver-dev-12.4.127-0 
+  cuda-nvcc          nvidia/label/cuda-12.1.1/linux-64::cuda-nvcc-12.1.105-0 
+  cuda-nvrtc         nvidia/linux-64::cuda-nvrtc-12.4.127-0 
+  libcublas          nvidia/linux-64::libcublas-12.4.5.8-0 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... done
+#
+# To activate this environment, use
+#
+#     $ conda activate /tmp/validation/cuda
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+
+Channel "defaults" has the following notices:
+  [warning] -- Wed Sep 30 00:00:00 2026
+  Anaconda will stop building new Python 3.10 packages on the main channel after October 31, 2026. Existing Python 3.10 packages will stay available but will no longer get new builds or security fixes. We recommend upgrading to Python 3.11 or later. Details: https://www.anaconda.com/docs/reference/policies-practices/python-version-support?utm_source=channel_notices
+

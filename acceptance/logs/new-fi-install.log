@@ -1,0 +1,40 @@
+592b110a78725e034daf3a3c978053e7dae92e5c
+Collecting flashinfer-python==0.2.5
+  Downloading flashinfer_python-0.2.5.tar.gz (2.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 18.9 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting ninja==1.11.1.4
+  Downloading ninja-1.11.1.4-py3-none-manylinux_2_12_x86_64.manylinux2010_x86_64.whl.metadata (5.0 kB)
+Downloading ninja-1.11.1.4-py3-none-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (422 kB)
+Building wheels for collected packages: flashinfer-python
+  Building wheel for flashinfer-python (pyproject.toml): started
+  Building wheel for flashinfer-python (pyproject.toml): finished with status 'done'
+  Created wheel for flashinfer-python: filename=flashinfer_python-0.2.5-py3-none-any.whl size=4124482 sha256=073205a7e60e51bd7013b4438bce79147fff5c4bab7f3f5724a099d1b333e504
+  Stored in directory: /local/.cache/pip/wheels/04/8a/a1/1b2b48a9c798e867cc804d16cc5561de45aafc8dda004abcf2
+Successfully built flashinfer-python
+Installing collected packages: ninja, flashinfer-python
+
+Successfully installed flashinfer-python-0.2.5 ninja-1.11.1.4
+
+[notice] A new release of pip is available: 25.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/tmp/validation/newfi/flashinfer/__init__.py", line 18, in <module>
+    from .activation import gelu_and_mul as gelu_and_mul
+  File "/tmp/validation/newfi/flashinfer/activation.py", line 22, in <module>
+    from .jit import gen_act_and_mul_module, has_prebuilt_ops, load_cuda_ops  # noqa: F401
+  File "/tmp/validation/newfi/flashinfer/jit/__init__.py", line 21, in <module>
+    from .activation import gen_act_and_mul_module as gen_act_and_mul_module
+  File "/tmp/validation/newfi/flashinfer/jit/activation.py", line 23, in <module>
+    from .utils import write_if_different
+  File "/tmp/validation/newfi/flashinfer/jit/utils.py", line 73, in <module>
+    torch.uint32: "uint32_t",
+  File "/tmp/validation/env/lib/python3.10/site-packages/torch/__init__.py", line 1833, in __getattr__
+    raise AttributeError(f"module '{__name__}' has no attribute '{name}'")
+AttributeError: module 'torch' has no attribute 'uint32'

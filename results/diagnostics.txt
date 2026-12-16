@@ -1,0 +1,9 @@
+qwen
+[]
+ops
+[]
+[('cuBLAS',), ('original',), ('fused',), ('leet',), ('mm',), ('attention',), ('flash',)]
+binary
+[]
+hooks
+['No NVTX events collected. Does the process use NVTX?']

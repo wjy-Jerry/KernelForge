@@ -1,0 +1,9 @@
+Collecting fastapi==0.115.12
+  Using cached fastapi-0.115.12-py3-none-any.whl.metadata (27 kB)
+Collecting starlette==0.46.2
+  Using cached starlette-0.46.2-py3-none-any.whl.metadata (6.2 kB)
+Using cached fastapi-0.115.12-py3-none-any.whl (95 kB)
+Using cached starlette-0.46.2-py3-none-any.whl (72 kB)
+Installing collected packages: starlette, fastapi
+
+Successfully installed fastapi-0.115.12 starlette-0.46.2

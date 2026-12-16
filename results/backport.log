@@ -1,0 +1,18 @@
+bash: /opt/python/lib/libtinfo.so.6: no version information available (required by bash)
+14 torch.float16 True Please set `use_tensor_cores=True` in single_decode_with_kv_cache for group size 7.
+14 torch.float16 False Please set `use_tensor_cores=True` in single_decode_with_kv_cache for group size 7.
+14 torch.bfloat16 True Please set `use_tensor_cores=True` in single_decode_with_kv_cache for group size 7.
+14 torch.bfloat16 False Please set `use_tensor_cores=True` in single_decode_with_kv_cache for group size 7.
+16 torch.float16 True 0.0
+16 torch.float16 False 0.0001220703125
+16 torch.bfloat16 True 0.0
+16 torch.bfloat16 False 0.0009765625
+patching file flashinfer/decode.py
+14 torch.float16 True 0.0
+14 torch.float16 False Please set `use_tensor_cores=True` in single_decode_with_kv_cache for group size 7.
+14 torch.bfloat16 True 0.0
+14 torch.bfloat16 False Please set `use_tensor_cores=True` in single_decode_with_kv_cache for group size 7.
+16 torch.float16 True 0.0
+16 torch.float16 False 0.0001220703125
+16 torch.bfloat16 True 0.0
+16 torch.bfloat16 False 0.0009765625

@@ -1,0 +1,40 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+/tmp/validation/env/lib/python3.10/site-packages/torch/nn/modules/module.py:1527: FutureWarning: `num_logits_to_keep` is deprecated and will be removed in version 4.50 for `Qwen2ForCausalLM.forward`. Use `logits_to_keep` instead.
+  return forward_call(*args, **kwargs)
+STAGE:2026-12-17 03:41:07 268254:268254 ActivityProfilerController.cpp:312] Completed Stage: Warm Up
+STAGE:2026-12-17 03:41:07 268254:268254 ActivityProfilerController.cpp:318] Completed Stage: Collection
+STAGE:2026-12-17 03:41:07 268254:268254 ActivityProfilerController.cpp:322] Completed Stage: Post Processing
+1 eager 81.91999793052673 us event incl. host gaps
+1 original 38.816001266241074 us event incl. host gaps
+128 eager 87.99999952316284 us event incl. host gaps
+128 original 36.86400130391121 us event incl. host gaps
+2048 eager 117.76000261306763 us event incl. host gaps
+2048 original 91.2960022687912 us event incl. host gaps
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                            aten::slice         1.36%     814.000us         1.55%     932.000us       3.149us           296  
+                                       aten::as_strided         0.39%     234.000us         0.39%     234.000us       0.289us           809  
+                                        aten::embedding         0.49%     295.000us         1.69%       1.016ms       1.016ms             1  
+                                          aten::reshape         1.69%       1.012ms         5.40%       3.239ms      10.250us           316  
+                                             aten::view         0.24%     142.000us         0.24%     142.000us       0.365us           389  
+                                     aten::index_select         0.61%     366.000us         1.19%     714.000us     714.000us             1  
+                                            aten::empty         1.78%       1.068ms         1.78%       1.068ms       5.505us           194  
+                                          aten::resize_         0.27%     162.000us         0.27%     162.000us       3.240us            50  
+                                       cudaLaunchKernel        31.40%      18.848ms        31.40%      18.848ms      17.533us          1075  
+                                           aten::arange         0.95%     571.000us         5.95%       3.570ms      36.429us            98  
+                                        aten::unsqueeze         0.27%     164.000us         0.30%     180.000us       1.800us           100  
+                                               aten::to         0.96%     574.000us         7.11%       4.265ms      27.876us           153  
+                                           aten::expand         0.13%      77.000us         0.13%      81.000us       1.588us            51  
+                                         aten::_to_copy         1.19%     713.000us         6.78%       4.068ms      40.277us           101  
+                                    aten::empty_strided         1.12%     674.000us         1.12%     674.000us       5.392us           125  
+                                            aten::copy_         2.48%       1.490ms         7.20%       4.319ms      28.987us           149  
+                                           aten::matmul         1.05%     631.000us        10.00%       6.004ms      61.265us            98  
+                                              aten::bmm         0.10%      60.000us         0.18%     107.000us     107.000us             1  
+cudaOccupancyMaxActiveBlocksPerMultiprocessorWithFla...        15.75%       9.456ms        15.75%       9.456ms     315.200us            30  
+                                     aten::_unsafe_view         0.11%      67.000us         0.11%      67.000us       0.459us           146  
+                                        aten::transpose         0.57%     340.000us         0.72%     431.000us       1.191us           362  
+                                              aten::cat         3.02%       1.813ms         5.68%       3.407ms      35.124us            97  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 60.022ms
+
